@@ -36,7 +36,7 @@
   "rating": {
     "value": 3.8,
     "count": 179,
-    "at": "2026-11-14T16:38:04.344Z"
+    "at": "2026-11-28T18:16:59.390Z"
   },
   "priceLevel": "$$",
   "tikiConfidence": 0.884,
@@ -48,23 +48,23 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-14T16:38:04.344Z"
+      "observedAt": "2026-11-28T18:16:59.390Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-14T16:38:04.344Z"
+      "observedAt": "2026-11-28T18:16:59.390Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-11-14T16:38:04.344Z"
+      "observedAt": "2026-11-28T18:16:59.390Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-11-14T16:38:04.344Z"
+      "observedAt": "2026-11-28T18:16:59.390Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-14T16:38:04.344Z"
+      "observedAt": "2026-11-28T18:16:59.390Z"
     },
     "location": {
       "sourceId": "google",
@@ -72,15 +72,15 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-14T16:38:04.344Z"
+      "observedAt": "2026-11-28T18:16:59.390Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-11-14T16:38:04.344Z"
+      "observedAt": "2026-11-28T18:16:59.390Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-14T16:38:04.344Z"
+      "observedAt": "2026-11-28T18:16:59.390Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -93,7 +93,7 @@
       "sourceRef": "ChIJb9CQFqOse0gRhck4IwQCNoA",
       "url": "https://maps.google.com/?cid=9238573902391200133&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-10-26T04:35:53.528Z",
-      "lastSeenAt": "2026-11-14T16:38:04.344Z"
+      "lastSeenAt": "2026-11-28T18:16:59.390Z"
     },
     {
       "sourceId": "mytiki",
@@ -118,6 +118,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-11-22T18:21:57.159Z",
-  "lastVerifiedAt": "2026-11-14T16:38:04.344Z"
+  "lastSyncedAt": "2026-11-28T18:16:59.390Z",
+  "lastVerifiedAt": "2026-11-28T18:16:59.390Z"
 }
