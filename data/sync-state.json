@@ -9,11 +9,11 @@
       "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-11-28T18:16:59.390Z",
-      "lastDiscoveryAt": "2026-11-28T18:16:59.390Z",
+      "lastRunAt": "2026-11-29T18:44:05.108Z",
+      "lastDiscoveryAt": "2026-11-29T18:44:05.108Z",
       "lastStatus": "ok",
       "observationCount": 316,
-      "requestCount": 1
+      "requestCount": 2
     },
     "overture": {
       "lastRunAt": "2026-11-28T18:16:59.390Z",
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-11-28T18:16:59.390Z",
-      "lastDiscoveryAt": "2026-11-28T18:16:59.390Z",
+      "lastRunAt": "2026-11-29T18:44:05.108Z",
+      "lastDiscoveryAt": "2026-11-29T18:44:05.108Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -51,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-11-28T18:16:59.390Z",
+      "lastRunAt": "2026-11-29T18:44:05.108Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,22 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-11-29T18:44:05.108Z",
+      "durationMs": 37897,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 10,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 10,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-11-28T18:16:59.390Z",
       "durationMs": 1127228,
@@ -493,22 +509,6 @@
       "needsReview": 562,
       "googleCalls": 24,
       "warnings": []
-    },
-    {
-      "at": "2026-11-01T16:50:03.603Z",
-      "durationMs": 257194,
-      "sources": [
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 20,
-      "placesPublished": 572,
-      "needsReview": 572,
-      "googleCalls": 32,
-      "warnings": [
-        "osm: discovery failed: The operation was aborted due to timeout"
-      ]
     }
   ]
 }
