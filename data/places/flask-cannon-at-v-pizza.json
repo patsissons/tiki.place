@@ -118,7 +118,7 @@
   "rating": {
     "value": 4.4,
     "count": 1175,
-    "at": "2026-11-16T20:31:46.025Z"
+    "at": "2026-11-30T23:27:18.740Z"
   },
   "priceLevel": "$$",
   "established": 2018,
@@ -132,19 +132,19 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "established": {
       "sourceId": "tikirat",
@@ -152,11 +152,11 @@
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "location": {
       "sourceId": "google",
@@ -164,15 +164,15 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-16T20:31:46.025Z"
+      "observedAt": "2026-11-30T23:27:18.740Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -185,7 +185,7 @@
       "sourceRef": "ChIJGxoynOkv5IgR9wHkM3qDnzw",
       "url": "https://maps.google.com/?cid=4368354724452499959&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-11-02T20:24:28.556Z",
-      "lastSeenAt": "2026-11-16T20:31:46.025Z"
+      "lastSeenAt": "2026-11-30T23:27:18.740Z"
     },
     {
       "sourceId": "tikirat",
@@ -196,6 +196,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-11-21T18:26:53.842Z",
-  "lastVerifiedAt": "2026-11-16T20:31:46.025Z"
+  "lastSyncedAt": "2026-11-30T23:27:18.740Z",
+  "lastVerifiedAt": "2026-11-30T23:27:18.740Z"
 }

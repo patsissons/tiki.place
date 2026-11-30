@@ -9,8 +9,8 @@
       "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-11-29T18:44:05.108Z",
-      "lastDiscoveryAt": "2026-11-29T18:44:05.108Z",
+      "lastRunAt": "2026-11-30T23:27:18.740Z",
+      "lastDiscoveryAt": "2026-11-30T23:27:18.740Z",
       "lastStatus": "ok",
       "observationCount": 316,
       "requestCount": 2
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-11-29T18:44:05.108Z",
-      "lastDiscoveryAt": "2026-11-29T18:44:05.108Z",
+      "lastRunAt": "2026-11-30T23:27:18.740Z",
+      "lastDiscoveryAt": "2026-11-30T23:27:18.740Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -51,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-11-29T18:44:05.108Z",
+      "lastRunAt": "2026-11-30T23:27:18.740Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,22 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-11-30T23:27:18.740Z",
+      "durationMs": 35678,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 3,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 3,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-11-29T18:44:05.108Z",
       "durationMs": 37897,
@@ -493,21 +509,6 @@
       "placesPublished": 582,
       "needsReview": 554,
       "googleCalls": 16,
-      "warnings": []
-    },
-    {
-      "at": "2026-11-02T20:24:28.556Z",
-      "durationMs": 145375,
-      "sources": [
-        "osm",
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 21,
-      "placesPublished": 576,
-      "needsReview": 562,
-      "googleCalls": 24,
       "warnings": []
     }
   ]
