@@ -12,6 +12,12 @@
       "pro": 1480,
       "enterprise": 66,
       "textSearch": 91
+    },
+    "2026-12": {
+      "essentials": 0,
+      "pro": 0,
+      "enterprise": 0,
+      "textSearch": 0
     }
   },
   "days": {
@@ -198,6 +204,12 @@
     "2026-11-30": {
       "essentials": 0,
       "pro": 3,
+      "enterprise": 0,
+      "textSearch": 0
+    },
+    "2026-12-02": {
+      "essentials": 0,
+      "pro": 0,
       "enterprise": 0,
       "textSearch": 0
     }
