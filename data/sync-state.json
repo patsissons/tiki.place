@@ -2,16 +2,15 @@
   "version": 1,
   "sources": {
     "osm": {
-      "lastRunAt": "2026-12-02T08:03:05.373Z",
-      "lastDiscoveryAt": "2026-11-24T20:41:19.496Z",
-      "lastStatus": "error",
-      "observationCount": 610,
-      "requestCount": 1,
-      "error": "The operation was aborted due to timeout"
+      "lastRunAt": "2026-12-03T12:40:56.611Z",
+      "lastDiscoveryAt": "2026-12-03T12:40:56.611Z",
+      "lastStatus": "ok",
+      "observationCount": 613,
+      "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-12-02T08:03:05.373Z",
-      "lastDiscoveryAt": "2026-12-02T08:03:05.373Z",
+      "lastRunAt": "2026-12-03T12:40:56.611Z",
+      "lastDiscoveryAt": "2026-12-03T12:40:56.611Z",
       "lastStatus": "ok",
       "observationCount": 316,
       "requestCount": 2
@@ -24,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-12-02T08:03:05.373Z",
-      "lastDiscoveryAt": "2026-12-02T08:03:05.373Z",
+      "lastRunAt": "2026-12-03T12:40:56.611Z",
+      "lastDiscoveryAt": "2026-12-03T12:40:56.611Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -52,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-02T08:03:05.373Z",
+      "lastRunAt": "2026-12-03T12:40:56.611Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -60,6 +59,23 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-03T12:40:56.611Z",
+      "durationMs": 165304,
+      "sources": [
+        "osm",
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 1,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 0,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-12-02T08:03:05.373Z",
       "durationMs": 275154,
@@ -489,20 +505,6 @@
     {
       "at": "2026-11-06T17:31:30.171Z",
       "durationMs": 2240,
-      "sources": [
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 0,
-      "placesPublished": 582,
-      "needsReview": 554,
-      "googleCalls": 0,
-      "warnings": []
-    },
-    {
-      "at": "2026-11-05T18:05:36.015Z",
-      "durationMs": 3729,
       "sources": [
         "tikirat",
         "user-submission"

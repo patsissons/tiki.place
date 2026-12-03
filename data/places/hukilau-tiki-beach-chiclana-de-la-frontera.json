@@ -1,13 +1,16 @@
 {
   "id": "hukilau-tiki-beach-chiclana-de-la-frontera",
   "name": "Hukilau Tiki Beach",
-  "aliases": [],
+  "aliases": [
+    "Hukilau Tiki Bar"
+  ],
   "location": {
     "lat": 36.3740326,
     "lng": -6.1881824,
     "precision": "rooftop"
   },
   "address": {
+    "street": "Paseo Marítimo",
     "locality": "Chiclana de la Frontera",
     "region": "Andalucía",
     "postalCode": "11139",
@@ -17,7 +20,8 @@
   "timezone": "Europe/Madrid",
   "externalIds": {
     "overture": "aaf144dd-4fda-4824-9460-f8796bd5364b",
-    "google": "ChIJrRNKcdAzDA0R1LpyHh_JyoY"
+    "google": "ChIJrRNKcdAzDA0R1LpyHh_JyoY",
+    "osm": "node/4214045422"
   },
   "status": {
     "value": "open",
@@ -118,7 +122,7 @@
     "at": "2026-11-24T20:41:19.496Z"
   },
   "priceLevel": "$$",
-  "tikiConfidence": 0.834,
+  "tikiConfidence": 0.884,
   "review": {
     "state": "auto_approved",
     "by": "auto",
@@ -179,6 +183,13 @@
       "lastSeenAt": "2026-11-24T20:41:19.496Z"
     },
     {
+      "sourceId": "osm",
+      "sourceRef": "node/4214045422",
+      "url": "https://www.openstreetmap.org/node/4214045422",
+      "firstSeenAt": "2026-12-03T12:40:56.611Z",
+      "lastSeenAt": "2026-12-03T12:40:56.611Z"
+    },
+    {
       "sourceId": "overture",
       "sourceRef": "aaf144dd-4fda-4824-9460-f8796bd5364b",
       "url": "https://explore.overturemaps.org/?feature=places.place.aaf144dd-4fda-4824-9460-f8796bd5364b#17/36.3740348815918/-6.1881585121154785",
@@ -187,6 +198,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-11-24T20:41:19.496Z",
+  "lastSyncedAt": "2026-12-03T12:40:56.611Z",
   "lastVerifiedAt": "2026-11-24T20:41:19.496Z"
 }
