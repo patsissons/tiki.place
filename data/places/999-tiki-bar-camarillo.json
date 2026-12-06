@@ -117,7 +117,7 @@
   "rating": {
     "value": 4,
     "count": 43,
-    "at": "2026-11-22T17:52:17.009Z"
+    "at": "2026-12-06T18:45:36.453Z"
   },
   "priceLevel": "$",
   "tikiConfidence": 0.998,
@@ -130,15 +130,15 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "contact.website": {
       "sourceId": "owner",
@@ -146,11 +146,11 @@
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "location": {
       "sourceId": "owner",
@@ -158,15 +158,15 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -186,7 +186,7 @@
       "sourceRef": "ChIJ1z5OAQA36IARS6fZZUreRMU",
       "url": "https://maps.google.com/?cid=14214730735005837131&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-11-22T17:52:17.009Z",
-      "lastSeenAt": "2026-11-22T17:52:17.009Z"
+      "lastSeenAt": "2026-12-06T18:45:36.453Z"
     },
     {
       "sourceId": "mytiki",
@@ -211,6 +211,6 @@
     }
   ],
   "firstSeenAt": "2026-10-30T20:39:09.190Z",
-  "lastSyncedAt": "2026-11-22T18:32:19.564Z",
-  "lastVerifiedAt": "2026-11-22T17:52:17.009Z"
+  "lastSyncedAt": "2026-12-06T18:45:36.453Z",
+  "lastVerifiedAt": "2026-12-06T18:45:36.453Z"
 }

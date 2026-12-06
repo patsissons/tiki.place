@@ -9,11 +9,11 @@
       "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-12-05T18:48:55.445Z",
-      "lastDiscoveryAt": "2026-12-05T18:48:55.445Z",
+      "lastRunAt": "2026-12-06T18:45:36.453Z",
+      "lastDiscoveryAt": "2026-12-06T18:45:36.453Z",
       "lastStatus": "ok",
       "observationCount": 316,
-      "requestCount": 1
+      "requestCount": 2
     },
     "overture": {
       "lastRunAt": "2026-12-02T03:26:44.730Z",
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-12-05T18:48:55.445Z",
-      "lastDiscoveryAt": "2026-12-05T18:48:55.445Z",
+      "lastRunAt": "2026-12-06T18:45:36.453Z",
+      "lastDiscoveryAt": "2026-12-06T18:45:36.453Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -51,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-05T18:48:55.445Z",
+      "lastRunAt": "2026-12-06T18:45:36.453Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,22 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-06T18:45:36.453Z",
+      "durationMs": 59789,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 78,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 78,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-12-05T18:48:55.445Z",
       "durationMs": 24222,
@@ -507,20 +523,6 @@
       "warnings": [
         "osm: discovery failed: overpass https://overpass.kumi.systems/api/interpreter returned 504"
       ]
-    },
-    {
-      "at": "2026-11-08T16:42:45.858Z",
-      "durationMs": 3311,
-      "sources": [
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 0,
-      "placesPublished": 582,
-      "needsReview": 554,
-      "googleCalls": 0,
-      "warnings": []
     }
   ]
 }

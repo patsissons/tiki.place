@@ -86,7 +86,7 @@
   "rating": {
     "value": 4.8,
     "count": 184,
-    "at": "2026-11-22T17:52:17.009Z"
+    "at": "2026-12-06T18:45:36.453Z"
   },
   "priceLevel": "$",
   "tikiConfidence": 0.763,
@@ -98,27 +98,27 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "location": {
       "sourceId": "google",
@@ -126,15 +126,15 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-22T17:52:17.009Z"
+      "observedAt": "2026-12-06T18:45:36.453Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -147,7 +147,7 @@
       "sourceRef": "ChIJt5e54G6FY0gRLyqDyJiDuZQ",
       "url": "https://maps.google.com/?cid=10716741480527112751&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-11-22T17:52:17.009Z",
-      "lastSeenAt": "2026-11-22T17:52:17.009Z"
+      "lastSeenAt": "2026-12-06T18:45:36.453Z"
     },
     {
       "sourceId": "overture",
@@ -158,6 +158,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-11-22T17:52:17.009Z",
-  "lastVerifiedAt": "2026-11-22T17:52:17.009Z"
+  "lastSyncedAt": "2026-12-06T18:45:36.453Z",
+  "lastVerifiedAt": "2026-12-06T18:45:36.453Z"
 }
