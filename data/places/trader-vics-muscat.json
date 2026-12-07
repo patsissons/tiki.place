@@ -42,11 +42,11 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "contact.phone": {
       "sourceId": "mytiki",
@@ -62,7 +62,7 @@
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "location": {
       "sourceId": "google",
@@ -70,7 +70,7 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -90,7 +90,7 @@
       "sourceRef": "ChIJ1df_FLP4kT4ROKq4BSBy_oY",
       "url": "https://maps.google.com/?cid=9727337727027358264&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-11-23T22:04:49.340Z",
-      "lastSeenAt": "2026-11-23T22:04:49.340Z"
+      "lastSeenAt": "2026-12-07T23:51:46.637Z"
     },
     {
       "sourceId": "mytiki",
@@ -108,6 +108,6 @@
     }
   ],
   "firstSeenAt": "2026-11-21T22:52:15.230Z",
-  "lastSyncedAt": "2026-11-24T04:03:30.095Z",
-  "lastVerifiedAt": "2026-11-23T22:04:49.340Z"
+  "lastSyncedAt": "2026-12-07T23:51:46.637Z",
+  "lastVerifiedAt": "2026-12-07T23:51:46.637Z"
 }

@@ -120,7 +120,7 @@
   "rating": {
     "value": 4.6,
     "count": 2290,
-    "at": "2026-11-23T22:04:49.340Z"
+    "at": "2026-12-07T23:51:46.637Z"
   },
   "priceLevel": "$",
   "established": 2021,
@@ -133,19 +133,19 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "established": {
       "sourceId": "tikirat",
@@ -153,11 +153,11 @@
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "location": {
       "sourceId": "google",
@@ -169,11 +169,11 @@
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -193,7 +193,7 @@
       "sourceRef": "ChIJ--vUPU91IocRPMVnJs2eIpA",
       "url": "https://maps.google.com/?cid=10386038294619604284&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-11-23T22:04:49.340Z",
-      "lastSeenAt": "2026-11-23T22:04:49.340Z"
+      "lastSeenAt": "2026-12-07T23:51:46.637Z"
     },
     {
       "sourceId": "tikiatlas",
@@ -218,6 +218,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-11-23T22:04:49.340Z",
-  "lastVerifiedAt": "2026-11-23T22:04:49.340Z"
+  "lastSyncedAt": "2026-12-07T23:51:46.637Z",
+  "lastVerifiedAt": "2026-12-07T23:51:46.637Z"
 }

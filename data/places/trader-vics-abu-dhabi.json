@@ -38,11 +38,11 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "established": {
       "sourceId": "tikiatlas",
@@ -50,7 +50,7 @@
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "location": {
       "sourceId": "google",
@@ -78,7 +78,7 @@
       "sourceRef": "ChIJH3txkVFmXj4R_xwM6m-1aMo",
       "url": "https://maps.google.com/?cid=14585106885512011007&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-11-23T22:04:49.340Z",
-      "lastSeenAt": "2026-11-23T22:04:49.340Z"
+      "lastSeenAt": "2026-12-07T23:51:46.637Z"
     },
     {
       "sourceId": "tikiatlas",
@@ -89,6 +89,6 @@
     }
   ],
   "firstSeenAt": "2026-11-21T22:52:15.230Z",
-  "lastSyncedAt": "2026-11-24T04:03:48.984Z",
-  "lastVerifiedAt": "2026-11-23T22:04:49.340Z"
+  "lastSyncedAt": "2026-12-07T23:51:46.637Z",
+  "lastVerifiedAt": "2026-12-07T23:51:46.637Z"
 }

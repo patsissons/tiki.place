@@ -30,7 +30,7 @@
   "contact": {
     "phone": "+44 113 242 3966",
     "website": "http://www.tikihideaway.co.uk/",
-    "googleMapsUri": "https://maps.google.com/?cid=1052577286705427303&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "googleMapsUri": "https://maps.google.com/?cid=1052577286705427303&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   "tikiConfidence": 0.86,
   "review": {
@@ -41,11 +41,11 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "contact.phone": {
       "sourceId": "mytiki",
@@ -57,7 +57,7 @@
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "location": {
       "sourceId": "google",
@@ -65,7 +65,7 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-23T22:04:49.340Z"
+      "observedAt": "2026-12-07T23:51:46.637Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -76,9 +76,9 @@
     {
       "sourceId": "google",
       "sourceRef": "ChIJvZYmphlceUgRZ7O4KHeBmw4",
-      "url": "https://maps.google.com/?cid=1052577286705427303&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+      "url": "https://maps.google.com/?cid=1052577286705427303&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-11-23T22:04:49.340Z",
-      "lastSeenAt": "2026-11-23T22:04:49.340Z"
+      "lastSeenAt": "2026-12-07T23:51:46.637Z"
     },
     {
       "sourceId": "mytiki",
@@ -96,6 +96,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-11-24T04:03:30.095Z",
-  "lastVerifiedAt": "2026-11-23T22:04:49.340Z"
+  "lastSyncedAt": "2026-12-07T23:51:46.637Z",
+  "lastVerifiedAt": "2026-12-07T23:51:46.637Z"
 }
