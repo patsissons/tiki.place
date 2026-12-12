@@ -105,7 +105,7 @@
   "rating": {
     "value": 4.7,
     "count": 21,
-    "at": "2026-11-27T19:30:15.788Z"
+    "at": "2026-12-12T03:26:56.746Z"
   },
   "tikiConfidence": 0.834,
   "review": {
@@ -116,23 +116,23 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "location": {
       "sourceId": "google",
@@ -140,11 +140,11 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -157,7 +157,7 @@
       "sourceRef": "ChIJFWXeKjLgyIkRkdLL20Mq3q4",
       "url": "https://maps.google.com/?cid=12600555278367969937&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-10-26T04:35:53.528Z",
-      "lastSeenAt": "2026-11-27T19:30:15.788Z"
+      "lastSeenAt": "2026-12-12T03:26:56.746Z"
     },
     {
       "sourceId": "overture",
@@ -175,6 +175,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-11-27T19:30:15.788Z",
-  "lastVerifiedAt": "2026-11-27T19:30:15.788Z"
+  "lastSyncedAt": "2026-12-12T03:26:56.746Z",
+  "lastVerifiedAt": "2026-12-12T03:26:56.746Z"
 }

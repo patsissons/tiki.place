@@ -23,9 +23,9 @@
     "tikirat": "tiki-ti"
   },
   "status": {
-    "value": "temporarily_closed",
+    "value": "open",
     "sourceId": "google",
-    "at": "2026-11-27T19:30:15.788Z"
+    "at": "2026-12-12T03:26:56.746Z"
   },
   "hours": {
     "periods": [
@@ -88,7 +88,7 @@
   "rating": {
     "value": 4.7,
     "count": 794,
-    "at": "2026-11-27T19:30:15.788Z"
+    "at": "2026-12-12T03:26:56.746Z"
   },
   "priceLevel": "$$",
   "established": 1961,
@@ -101,19 +101,19 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "established": {
       "sourceId": "tikirat",
@@ -121,11 +121,11 @@
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "location": {
       "sourceId": "google",
@@ -133,15 +133,15 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -161,7 +161,7 @@
       "sourceRef": "ChIJOw7tO03HwoARpYVvqyQzimI",
       "url": "https://maps.google.com/?cid=7100543995091060133&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-10-26T04:28:59.067Z",
-      "lastSeenAt": "2026-11-27T19:30:15.788Z"
+      "lastSeenAt": "2026-12-12T03:26:56.746Z"
     },
     {
       "sourceId": "mytiki",
@@ -207,6 +207,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-11-27T19:30:15.788Z",
-  "lastVerifiedAt": "2026-11-27T19:30:15.788Z"
+  "lastSyncedAt": "2026-12-12T03:26:56.746Z",
+  "lastVerifiedAt": "2026-12-12T03:26:56.746Z"
 }

@@ -3,8 +3,8 @@
   "name": "Tiki Bar",
   "aliases": [],
   "location": {
-    "lat": 28.214345599999998,
-    "lng": -80.6120098,
+    "lat": 28.2143144,
+    "lng": -80.6120068,
     "precision": "rooftop"
   },
   "address": {
@@ -106,7 +106,7 @@
   "rating": {
     "value": 4.7,
     "count": 57,
-    "at": "2026-11-27T19:30:15.788Z"
+    "at": "2026-12-12T03:26:56.746Z"
   },
   "priceLevel": "$",
   "tikiConfidence": 0.834,
@@ -118,43 +118,43 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "location": {
       "sourceId": "google",
-      "observedAt": "2026-10-26T04:35:53.528Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-27T19:30:15.788Z"
+      "observedAt": "2026-12-12T03:26:56.746Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -167,7 +167,7 @@
       "sourceRef": "ChIJB-9ilSEb3ogRnhN_IktyTGA",
       "url": "https://maps.google.com/?cid=6939046792897958814&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-10-26T04:35:53.528Z",
-      "lastSeenAt": "2026-11-27T19:30:15.788Z"
+      "lastSeenAt": "2026-12-12T03:26:56.746Z"
     },
     {
       "sourceId": "overture",
@@ -178,6 +178,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-11-27T19:30:15.788Z",
-  "lastVerifiedAt": "2026-11-27T19:30:15.788Z"
+  "lastSyncedAt": "2026-12-12T03:26:56.746Z",
+  "lastVerifiedAt": "2026-12-12T03:26:56.746Z"
 }
