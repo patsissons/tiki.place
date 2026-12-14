@@ -9,11 +9,11 @@
       "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-12-13T02:02:56.461Z",
-      "lastDiscoveryAt": "2026-12-13T02:02:56.461Z",
+      "lastRunAt": "2026-12-14T01:58:31.064Z",
+      "lastDiscoveryAt": "2026-12-14T01:58:31.064Z",
       "lastStatus": "ok",
       "observationCount": 316,
-      "requestCount": 2
+      "requestCount": 1
     },
     "overture": {
       "lastRunAt": "2026-12-02T03:26:44.730Z",
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-12-13T02:02:56.461Z",
-      "lastDiscoveryAt": "2026-12-13T02:02:56.461Z",
+      "lastRunAt": "2026-12-14T01:58:31.064Z",
+      "lastDiscoveryAt": "2026-12-14T01:58:31.064Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -51,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-13T02:02:56.461Z",
+      "lastRunAt": "2026-12-14T01:58:31.064Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,22 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-14T01:58:31.064Z",
+      "durationMs": 6481,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 10,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 10,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-12-13T02:02:56.461Z",
       "durationMs": 231660,
@@ -523,20 +539,6 @@
       "placesPublished": 582,
       "needsReview": 554,
       "googleCalls": 4,
-      "warnings": []
-    },
-    {
-      "at": "2026-11-15T17:14:47.787Z",
-      "durationMs": 7813,
-      "sources": [
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 12,
-      "placesPublished": 582,
-      "needsReview": 554,
-      "googleCalls": 12,
       "warnings": []
     }
   ]

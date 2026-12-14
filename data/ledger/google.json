@@ -15,7 +15,7 @@
     },
     "2026-12": {
       "essentials": 0,
-      "pro": 670,
+      "pro": 680,
       "enterprise": 0,
       "textSearch": 0
     }
@@ -270,6 +270,12 @@
     "2026-12-13": {
       "essentials": 0,
       "pro": 39,
+      "enterprise": 0,
+      "textSearch": 0
+    },
+    "2026-12-14": {
+      "essentials": 0,
+      "pro": 10,
       "enterprise": 0,
       "textSearch": 0
     }

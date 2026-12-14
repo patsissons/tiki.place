@@ -5,8 +5,8 @@
     "Tiki Docks"
   ],
   "location": {
-    "lat": 29.147268699999998,
-    "lng": -80.9867752,
+    "lat": 29.147037500000003,
+    "lng": -80.9888599,
     "precision": "rooftop"
   },
   "address": {
@@ -118,7 +118,7 @@
   "rating": {
     "value": 4.6,
     "count": 2736,
-    "at": "2026-11-29T18:44:05.108Z"
+    "at": "2026-12-14T01:58:31.064Z"
   },
   "priceLevel": "$$",
   "tikiConfidence": 0.979,
@@ -131,43 +131,43 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "location": {
       "sourceId": "google",
-      "observedAt": "2026-11-01T16:50:03.603Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-11-29T18:44:05.108Z"
+      "observedAt": "2026-12-14T01:58:31.064Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -180,7 +180,7 @@
       "sourceRef": "ChIJpReaXQDZ5ogRPUNUMR6fLDQ",
       "url": "https://maps.google.com/?cid=3759554740972962621&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-11-01T16:50:03.603Z",
-      "lastSeenAt": "2026-11-29T18:44:05.108Z"
+      "lastSeenAt": "2026-12-14T01:58:31.064Z"
     },
     {
       "sourceId": "mytiki",
@@ -205,6 +205,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-11-29T18:44:05.108Z",
-  "lastVerifiedAt": "2026-11-29T18:44:05.108Z"
+  "lastSyncedAt": "2026-12-14T01:58:31.064Z",
+  "lastVerifiedAt": "2026-12-14T01:58:31.064Z"
 }
