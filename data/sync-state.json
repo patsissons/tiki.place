@@ -9,11 +9,11 @@
       "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-12-15T07:43:37.735Z",
-      "lastDiscoveryAt": "2026-12-15T07:43:37.735Z",
+      "lastRunAt": "2026-12-16T04:46:15.161Z",
+      "lastDiscoveryAt": "2026-12-16T04:46:15.161Z",
       "lastStatus": "ok",
       "observationCount": 316,
-      "requestCount": 2
+      "requestCount": 1
     },
     "overture": {
       "lastRunAt": "2026-12-02T03:26:44.730Z",
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-12-15T07:43:37.735Z",
-      "lastDiscoveryAt": "2026-12-15T07:43:37.735Z",
+      "lastRunAt": "2026-12-16T04:46:15.161Z",
+      "lastDiscoveryAt": "2026-12-16T04:46:15.161Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -51,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-15T07:43:37.735Z",
+      "lastRunAt": "2026-12-16T04:46:15.161Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,22 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-16T04:46:15.161Z",
+      "durationMs": 2510,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 0,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 0,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-12-15T07:43:37.735Z",
       "durationMs": 35793,
@@ -526,21 +542,6 @@
       "placesPublished": 582,
       "needsReview": 554,
       "googleCalls": 0,
-      "warnings": []
-    },
-    {
-      "at": "2026-11-17T19:13:01.376Z",
-      "durationMs": 134425,
-      "sources": [
-        "osm",
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 9,
-      "placesPublished": 582,
-      "needsReview": 554,
-      "googleCalls": 5,
       "warnings": []
     }
   ]
