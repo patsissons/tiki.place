@@ -9,11 +9,11 @@
       "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-12-16T04:46:15.161Z",
-      "lastDiscoveryAt": "2026-12-16T04:46:15.161Z",
+      "lastRunAt": "2026-12-17T16:39:26.662Z",
+      "lastDiscoveryAt": "2026-12-17T16:39:26.662Z",
       "lastStatus": "ok",
       "observationCount": 316,
-      "requestCount": 1
+      "requestCount": 2
     },
     "overture": {
       "lastRunAt": "2026-12-02T03:26:44.730Z",
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-12-16T04:46:15.161Z",
-      "lastDiscoveryAt": "2026-12-16T04:46:15.161Z",
+      "lastRunAt": "2026-12-17T16:39:26.662Z",
+      "lastDiscoveryAt": "2026-12-17T16:39:26.662Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -51,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-16T19:56:33.879Z",
+      "lastRunAt": "2026-12-17T16:39:26.662Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,22 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-17T16:39:26.662Z",
+      "durationMs": 4706,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 0,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 0,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-12-16T19:56:33.879Z",
       "durationMs": 31801,
@@ -518,20 +534,6 @@
     {
       "at": "2026-11-20T18:38:44.782Z",
       "durationMs": 2244,
-      "sources": [
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 0,
-      "placesPublished": 582,
-      "needsReview": 554,
-      "googleCalls": 0,
-      "warnings": []
-    },
-    {
-      "at": "2026-11-19T19:01:39.928Z",
-      "durationMs": 3618,
       "sources": [
         "tikirat",
         "user-submission"
