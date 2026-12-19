@@ -3,13 +3,15 @@
   "name": "The Tilted Tiki",
   "aliases": [],
   "location": {
-    "lat": 45.0543861,
-    "lng": -92.805336,
+    "lat": 45.0543707,
+    "lng": -92.8053374,
     "precision": "rooftop"
   },
   "address": {
+    "street": "324 Main Street South",
     "locality": "Stillwater",
     "region": "MN",
+    "postalCode": "55082",
     "country": "US"
   },
   "timezone": "America/Chicago",
@@ -25,7 +27,7 @@
   "contact": {
     "website": "http://www.thetiltedtiki.com/"
   },
-  "tikiConfidence": 0.974,
+  "tikiConfidence": 0.982,
   "review": {
     "state": "rejected",
     "by": "owner",
@@ -42,8 +44,8 @@
       "observedAt": "2026-10-26T04:19:34.568Z"
     },
     "location": {
-      "sourceId": "overture",
-      "observedAt": "2026-10-26T04:19:34.568Z"
+      "sourceId": "osm",
+      "observedAt": "2026-12-19T15:29:22.339Z"
     },
     "name": {
       "sourceId": "overture",
@@ -60,8 +62,7 @@
       "sourceRef": "node/12550237556",
       "url": "https://www.openstreetmap.org/node/12550237556",
       "firstSeenAt": "2026-10-26T04:08:35.388Z",
-      "lastSeenAt": "2026-10-26T04:08:35.388Z",
-      "missingSince": "2026-11-24T20:41:19.496Z"
+      "lastSeenAt": "2026-12-19T15:29:22.339Z"
     },
     {
       "sourceId": "overture",
@@ -91,5 +92,5 @@
     ]
   },
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-11-24T20:41:19.496Z"
+  "lastSyncedAt": "2026-12-19T15:29:22.339Z"
 }

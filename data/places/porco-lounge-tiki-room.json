@@ -2,7 +2,8 @@
   "id": "porco-lounge-tiki-room",
   "name": "Porco Lounge & Tiki Room",
   "aliases": [
-    "Porco Lounge Tiki Room"
+    "Porco Lounge Tiki Room",
+    "Porco Tiki Lounge"
   ],
   "location": {
     "lat": 41.4776993,
@@ -177,7 +178,7 @@
       "sourceRef": "way/252180623",
       "url": "https://www.openstreetmap.org/way/252180623",
       "firstSeenAt": "2026-10-26T04:08:35.388Z",
-      "lastSeenAt": "2026-10-26T04:08:35.388Z"
+      "lastSeenAt": "2026-12-19T15:29:22.339Z"
     },
     {
       "sourceId": "overture",
@@ -209,6 +210,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-12-11T03:34:50.265Z",
+  "lastSyncedAt": "2026-12-19T15:29:22.339Z",
   "lastVerifiedAt": "2026-12-11T03:34:50.265Z"
 }

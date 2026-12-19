@@ -2,18 +2,18 @@
   "version": 1,
   "sources": {
     "osm": {
-      "lastRunAt": "2026-12-13T02:02:56.461Z",
-      "lastDiscoveryAt": "2026-12-13T02:02:56.461Z",
+      "lastRunAt": "2026-12-19T15:29:22.339Z",
+      "lastDiscoveryAt": "2026-12-19T15:29:22.339Z",
       "lastStatus": "ok",
-      "observationCount": 612,
-      "requestCount": 1
+      "observationCount": 575,
+      "requestCount": 2
     },
     "tikirat": {
-      "lastRunAt": "2026-12-18T16:19:32.234Z",
-      "lastDiscoveryAt": "2026-12-18T16:19:32.234Z",
+      "lastRunAt": "2026-12-19T15:29:22.339Z",
+      "lastDiscoveryAt": "2026-12-19T15:29:22.339Z",
       "lastStatus": "ok",
       "observationCount": 316,
-      "requestCount": 1
+      "requestCount": 2
     },
     "overture": {
       "lastRunAt": "2026-12-02T03:26:44.730Z",
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-12-18T16:19:32.234Z",
-      "lastDiscoveryAt": "2026-12-18T16:19:32.234Z",
+      "lastRunAt": "2026-12-19T15:29:22.339Z",
+      "lastDiscoveryAt": "2026-12-19T15:29:22.339Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -37,21 +37,21 @@
       "requestCount": 0
     },
     "tikiatlas": {
-      "lastRunAt": "2026-12-13T02:02:56.461Z",
-      "lastDiscoveryAt": "2026-12-13T02:02:56.461Z",
+      "lastRunAt": "2026-12-19T15:29:22.339Z",
+      "lastDiscoveryAt": "2026-12-19T15:29:22.339Z",
       "lastStatus": "ok",
       "observationCount": 479,
       "requestCount": 2
     },
     "allthetikibars": {
-      "lastRunAt": "2026-12-13T02:02:56.461Z",
-      "lastDiscoveryAt": "2026-12-13T02:02:56.461Z",
+      "lastRunAt": "2026-12-19T15:29:22.339Z",
+      "lastDiscoveryAt": "2026-12-19T15:29:22.339Z",
       "lastStatus": "ok",
       "observationCount": 446,
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-18T16:19:32.234Z",
+      "lastRunAt": "2026-12-19T15:29:22.339Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,25 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-19T15:29:22.339Z",
+      "durationMs": 193516,
+      "sources": [
+        "allthetikibars",
+        "osm",
+        "tikiatlas",
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 33,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 0,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-12-18T16:19:32.234Z",
       "durationMs": 33306,
@@ -530,20 +549,6 @@
       "placesUpdated": 280,
       "placesPublished": 620,
       "needsReview": 164,
-      "googleCalls": 0,
-      "warnings": []
-    },
-    {
-      "at": "2026-11-21T17:36:50.948Z",
-      "durationMs": 3075,
-      "sources": [
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 0,
-      "placesPublished": 582,
-      "needsReview": 554,
       "googleCalls": 0,
       "warnings": []
     }

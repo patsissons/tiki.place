@@ -78,13 +78,21 @@
     },
     {
       "sourceId": "osm",
+      "sourceRef": "way/1301079252",
+      "url": "https://www.openstreetmap.org/way/1301079252",
+      "firstSeenAt": "2026-12-19T15:29:22.339Z",
+      "lastSeenAt": "2026-12-19T15:29:22.339Z"
+    },
+    {
+      "sourceId": "osm",
       "sourceRef": "way/1540893171",
       "url": "https://www.openstreetmap.org/way/1540893171",
       "firstSeenAt": "2026-10-26T04:08:35.388Z",
-      "lastSeenAt": "2026-10-26T04:08:35.388Z"
+      "lastSeenAt": "2026-10-26T04:08:35.388Z",
+      "missingSince": "2026-12-19T15:29:22.339Z"
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-11-21T18:26:53.842Z",
+  "lastSyncedAt": "2026-12-19T15:29:22.339Z",
   "lastVerifiedAt": "2026-11-09T20:49:19.347Z"
 }

@@ -90,7 +90,7 @@
     "at": "2026-12-07T23:51:46.637Z"
   },
   "priceLevel": "$$",
-  "tikiConfidence": 0.884,
+  "tikiConfidence": 0.834,
   "review": {
     "state": "auto_approved",
     "by": "auto",
@@ -155,7 +155,8 @@
       "sourceRef": "way/1548629164",
       "url": "https://www.openstreetmap.org/way/1548629164",
       "firstSeenAt": "2026-10-26T04:08:35.388Z",
-      "lastSeenAt": "2026-10-26T04:08:35.388Z"
+      "lastSeenAt": "2026-10-26T04:08:35.388Z",
+      "missingSince": "2026-12-19T15:29:22.339Z"
     },
     {
       "sourceId": "overture",
@@ -166,6 +167,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-12-07T23:51:46.637Z",
+  "lastSyncedAt": "2026-12-19T15:29:22.339Z",
   "lastVerifiedAt": "2026-12-07T23:51:46.637Z"
 }

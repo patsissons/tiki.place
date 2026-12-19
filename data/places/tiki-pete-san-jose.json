@@ -1,7 +1,9 @@
 {
   "id": "tiki-pete-san-jose",
   "name": "TIKI PETE",
-  "aliases": [],
+  "aliases": [
+    "Thep Thai Thai Cuisine;Obama for America;Da Kine"
+  ],
   "location": {
     "lat": 37.3359087,
     "lng": -121.8926047,
@@ -71,7 +73,7 @@
     "at": "2026-12-12T03:26:56.746Z"
   },
   "established": 2015,
-  "tikiConfidence": 1,
+  "tikiConfidence": 0.999,
   "review": {
     "state": "auto_approved",
     "by": "auto",
@@ -143,7 +145,7 @@
       "sourceRef": "way/45728006",
       "url": "https://www.openstreetmap.org/way/45728006",
       "firstSeenAt": "2026-10-26T04:08:35.388Z",
-      "lastSeenAt": "2026-10-26T04:08:35.388Z"
+      "lastSeenAt": "2026-12-19T15:29:22.339Z"
     },
     {
       "sourceId": "overture",
@@ -168,6 +170,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-12-12T03:26:56.746Z",
+  "lastSyncedAt": "2026-12-19T15:29:22.339Z",
   "lastVerifiedAt": "2026-12-12T03:26:56.746Z"
 }

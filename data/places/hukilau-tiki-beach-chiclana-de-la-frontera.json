@@ -10,7 +10,6 @@
     "precision": "rooftop"
   },
   "address": {
-    "street": "Paseo Marítimo",
     "locality": "Chiclana de la Frontera",
     "region": "Andalucía",
     "postalCode": "11139",
@@ -122,7 +121,7 @@
     "at": "2026-12-08T21:58:03.461Z"
   },
   "priceLevel": "$$",
-  "tikiConfidence": 0.884,
+  "tikiConfidence": 0.834,
   "review": {
     "state": "auto_approved",
     "by": "auto",
@@ -187,7 +186,8 @@
       "sourceRef": "node/4214045422",
       "url": "https://www.openstreetmap.org/node/4214045422",
       "firstSeenAt": "2026-12-03T12:40:56.611Z",
-      "lastSeenAt": "2026-12-03T12:40:56.611Z"
+      "lastSeenAt": "2026-12-03T12:40:56.611Z",
+      "missingSince": "2026-12-19T15:29:22.339Z"
     },
     {
       "sourceId": "overture",
@@ -198,6 +198,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-12-08T21:58:03.461Z",
+  "lastSyncedAt": "2026-12-19T15:29:22.339Z",
   "lastVerifiedAt": "2026-12-08T21:58:03.461Z"
 }

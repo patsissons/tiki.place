@@ -206,7 +206,8 @@
       "sourceRef": "node/14379174063",
       "url": "https://www.openstreetmap.org/node/14379174063",
       "firstSeenAt": "2026-11-17T19:13:01.376Z",
-      "lastSeenAt": "2026-11-17T19:13:01.376Z"
+      "lastSeenAt": "2026-11-17T19:13:01.376Z",
+      "missingSince": "2026-12-19T15:29:22.339Z"
     },
     {
       "sourceId": "overture",
@@ -238,6 +239,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-12-11T03:34:50.265Z",
+  "lastSyncedAt": "2026-12-19T15:29:22.339Z",
   "lastVerifiedAt": "2026-12-11T03:34:50.265Z"
 }
