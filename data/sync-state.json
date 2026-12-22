@@ -9,11 +9,11 @@
       "requestCount": 2
     },
     "tikirat": {
-      "lastRunAt": "2026-12-21T19:50:43.049Z",
-      "lastDiscoveryAt": "2026-12-21T19:50:43.049Z",
+      "lastRunAt": "2026-12-22T17:35:13.843Z",
+      "lastDiscoveryAt": "2026-12-22T17:35:13.843Z",
       "lastStatus": "ok",
       "observationCount": 316,
-      "requestCount": 2
+      "requestCount": 1
     },
     "overture": {
       "lastRunAt": "2026-12-02T03:26:44.730Z",
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-12-21T19:50:43.049Z",
-      "lastDiscoveryAt": "2026-12-21T19:50:43.049Z",
+      "lastRunAt": "2026-12-22T17:35:13.843Z",
+      "lastDiscoveryAt": "2026-12-22T17:35:13.843Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -51,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-21T19:50:43.049Z",
+      "lastRunAt": "2026-12-22T17:35:13.843Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,22 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-22T17:35:13.843Z",
+      "durationMs": 36773,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 110,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 110,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-12-21T19:50:43.049Z",
       "durationMs": 58522,
@@ -538,24 +554,6 @@
         "tiki-house-pecatu: Google place ChIJk4Vh0zxF0i0RqcnAUp_Sj1s no longer exists (404); needs review",
         "tiki-island: Google place ChIJ78Vg9UmifDURLYIet1o-CTo no longer exists (404); needs review",
         "tiki-taka-bar-summarecon-mall-serpong-pakulonan-barat: Google place ChIJpwdF5hD9aS4RtKG-AomCoWg no longer exists (404); needs review"
-      ]
-    },
-    {
-      "at": "2026-11-22T17:52:17.009Z",
-      "durationMs": 56741,
-      "sources": [
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 164,
-      "placesPublished": 620,
-      "needsReview": 176,
-      "googleCalls": 164,
-      "warnings": [
-        "lanai-tiki-eastvale: Google place ChIJgzyWGQDL3IARlvxBXW1fkgI no longer exists (404); needs review",
-        "no-vacancy-saint-petersburg: Google place ChIJMS54UaLhwogR9naeotRw1NA no longer exists (404); needs review",
-        "tiki-bar-bigfork: Google place ChIJBY7h0zGzZ1MRmNl4aithwLI no longer exists (404); needs review"
       ]
     }
   ]

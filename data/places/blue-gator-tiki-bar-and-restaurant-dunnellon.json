@@ -1,7 +1,9 @@
 {
   "id": "blue-gator-tiki-bar-and-restaurant-dunnellon",
-  "name": "Blue Gator Tiki Bar & Restaurant",
-  "aliases": [],
+  "name": "Blue Gator Tiki Bar & Sea Food Restaurant",
+  "aliases": [
+    "Blue Gator Tiki Bar & Restaurant"
+  ],
   "location": {
     "lat": 29.045858300000003,
     "lng": -82.4642105,
@@ -107,7 +109,7 @@
   "rating": {
     "value": 4.4,
     "count": 5020,
-    "at": "2026-12-07T23:51:46.637Z"
+    "at": "2026-12-22T17:35:13.843Z"
   },
   "priceLevel": "$",
   "tikiConfidence": 0.884,
@@ -119,27 +121,27 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "location": {
       "sourceId": "google",
@@ -147,15 +149,15 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-12-07T23:51:46.637Z"
+      "observedAt": "2026-12-22T17:35:13.843Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -168,7 +170,7 @@
       "sourceRef": "ChIJAZkQ2sJl6IgRjDcPMQHt2dw",
       "url": "https://maps.google.com/?cid=15914011347664189324&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-10-26T04:35:53.528Z",
-      "lastSeenAt": "2026-12-07T23:51:46.637Z"
+      "lastSeenAt": "2026-12-22T17:35:13.843Z"
     },
     {
       "sourceId": "osm",
@@ -186,6 +188,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-12-07T23:51:46.637Z",
-  "lastVerifiedAt": "2026-12-07T23:51:46.637Z"
+  "lastSyncedAt": "2026-12-22T17:35:13.843Z",
+  "lastVerifiedAt": "2026-12-22T17:35:13.843Z"
 }
