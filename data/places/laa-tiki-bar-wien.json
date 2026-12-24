@@ -37,15 +37,15 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-12-10T00:57:04.921Z"
+      "observedAt": "2026-12-24T17:18:52.452Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-12-10T00:57:04.921Z"
+      "observedAt": "2026-12-24T17:18:52.452Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-12-10T00:57:04.921Z"
+      "observedAt": "2026-12-24T17:18:52.452Z"
     },
     "location": {
       "sourceId": "google",
@@ -53,7 +53,7 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-12-10T00:57:04.921Z"
+      "observedAt": "2026-12-24T17:18:52.452Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -66,7 +66,7 @@
       "sourceRef": "ChIJ6z2Zx0ipbUcRqtg1fhILJWQ",
       "url": "https://maps.google.com/?cid=7216186151985862826&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-10-26T04:35:53.528Z",
-      "lastSeenAt": "2026-12-10T00:57:04.921Z"
+      "lastSeenAt": "2026-12-24T17:18:52.452Z"
     },
     {
       "sourceId": "overture",
@@ -77,6 +77,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-12-10T00:57:04.921Z",
-  "lastVerifiedAt": "2026-12-10T00:57:04.921Z"
+  "lastSyncedAt": "2026-12-24T17:18:52.452Z",
+  "lastVerifiedAt": "2026-12-24T17:18:52.452Z"
 }
