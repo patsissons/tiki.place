@@ -18,7 +18,8 @@
   "timezone": "America/Detroit",
   "externalIds": {
     "overture": "a7f721e9-2d56-4663-a73d-80528b5ab220",
-    "google": "ChIJZZmGWy7zI4gRiZui37OkC_M"
+    "google": "ChIJZZmGWy7zI4gRiZui37OkC_M",
+    "osm": "way/651807810"
   },
   "status": {
     "value": "open",
@@ -76,10 +77,10 @@
   "rating": {
     "value": 4.6,
     "count": 146,
-    "at": "2026-12-12T03:26:56.746Z"
+    "at": "2026-12-26T16:28:24.161Z"
   },
   "priceLevel": "$$",
-  "tikiConfidence": 0.95,
+  "tikiConfidence": 0.965,
   "review": {
     "state": "auto_approved",
     "by": "auto",
@@ -88,27 +89,27 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "contact.phone": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "location": {
       "sourceId": "google",
@@ -116,15 +117,15 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -137,7 +138,7 @@
       "sourceRef": "ChIJZZmGWy7zI4gRiZui37OkC_M",
       "url": "https://maps.google.com/?cid=17513272668418382729&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-10-26T04:35:53.528Z",
-      "lastSeenAt": "2026-12-12T03:26:56.746Z"
+      "lastSeenAt": "2026-12-26T16:28:24.161Z"
     },
     {
       "sourceId": "mytiki",
@@ -145,6 +146,13 @@
       "url": "https://mytiki.life/tiki-bars/te-fiti-tiki",
       "firstSeenAt": "2026-11-22T09:53:07.615Z",
       "lastSeenAt": "2026-11-22T09:53:07.615Z"
+    },
+    {
+      "sourceId": "osm",
+      "sourceRef": "way/651807810",
+      "url": "https://www.openstreetmap.org/way/651807810",
+      "firstSeenAt": "2026-12-26T16:28:24.161Z",
+      "lastSeenAt": "2026-12-26T16:28:24.161Z"
     },
     {
       "sourceId": "overture",
@@ -155,6 +163,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-12-12T03:26:56.746Z",
-  "lastVerifiedAt": "2026-12-12T03:26:56.746Z"
+  "lastSyncedAt": "2026-12-26T16:28:24.161Z",
+  "lastVerifiedAt": "2026-12-26T16:28:24.161Z"
 }

@@ -18,7 +18,8 @@
   "timezone": "America/New_York",
   "externalIds": {
     "overture": "8cc809ab-6e99-494d-9c17-29ed112f6847",
-    "google": "ChIJ2SzlGlzu2ogR_HBlIqPMuZ8"
+    "google": "ChIJ2SzlGlzu2ogR_HBlIqPMuZ8",
+    "osm": "node/14498094410"
   },
   "status": {
     "value": "open",
@@ -98,7 +99,7 @@
     "at": "2026-12-24T17:18:52.452Z"
   },
   "priceLevel": "$$",
-  "tikiConfidence": 0.834,
+  "tikiConfidence": 0.884,
   "review": {
     "state": "auto_approved",
     "by": "auto",
@@ -155,6 +156,13 @@
       "lastSeenAt": "2026-12-24T17:18:52.452Z"
     },
     {
+      "sourceId": "osm",
+      "sourceRef": "node/14498094410",
+      "url": "https://www.openstreetmap.org/node/14498094410",
+      "firstSeenAt": "2026-12-26T16:28:24.161Z",
+      "lastSeenAt": "2026-12-26T16:28:24.161Z"
+    },
+    {
       "sourceId": "overture",
       "sourceRef": "8cc809ab-6e99-494d-9c17-29ed112f6847",
       "url": "https://explore.overturemaps.org/?feature=places.place.8cc809ab-6e99-494d-9c17-29ed112f6847#17/25.928855895996094/-81.7297592163086",
@@ -163,6 +171,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:19:34.568Z",
-  "lastSyncedAt": "2026-12-24T17:18:52.452Z",
+  "lastSyncedAt": "2026-12-26T16:28:24.161Z",
   "lastVerifiedAt": "2026-12-24T17:18:52.452Z"
 }

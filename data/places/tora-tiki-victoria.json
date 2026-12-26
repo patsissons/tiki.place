@@ -99,7 +99,7 @@
   "rating": {
     "value": 4.5,
     "count": 453,
-    "at": "2026-12-12T03:26:56.746Z"
+    "at": "2026-12-26T16:28:24.161Z"
   },
   "priceLevel": "$$",
   "tikiConfidence": 1,
@@ -111,23 +111,23 @@
   "provenance": {
     "address": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "contact.googleMapsUri": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "contact.website": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "formattedAddress": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "hours": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "location": {
       "sourceId": "google",
@@ -135,15 +135,15 @@
     },
     "name": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "priceLevel": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "rating": {
       "sourceId": "google",
-      "observedAt": "2026-12-12T03:26:56.746Z"
+      "observedAt": "2026-12-26T16:28:24.161Z"
     },
     "timezone": {
       "sourceId": "system",
@@ -163,7 +163,7 @@
       "sourceRef": "ChIJg0Mk0NB1j1QR_muntY8JD40",
       "url": "https://maps.google.com/?cid=10164353396831120382&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "firstSeenAt": "2026-10-26T04:35:53.528Z",
-      "lastSeenAt": "2026-12-12T03:26:56.746Z"
+      "lastSeenAt": "2026-12-26T16:28:24.161Z"
     },
     {
       "sourceId": "mytiki",
@@ -177,8 +177,7 @@
       "sourceRef": "node/13307483322",
       "url": "https://www.openstreetmap.org/node/13307483322",
       "firstSeenAt": "2026-10-26T04:08:35.388Z",
-      "lastSeenAt": "2026-10-26T04:08:35.388Z",
-      "missingSince": "2026-12-19T15:29:22.339Z"
+      "lastSeenAt": "2026-12-26T16:28:24.161Z"
     },
     {
       "sourceId": "overture",
@@ -203,6 +202,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-12-19T15:29:22.339Z",
-  "lastVerifiedAt": "2026-12-12T03:26:56.746Z"
+  "lastSyncedAt": "2026-12-26T16:28:24.161Z",
+  "lastVerifiedAt": "2026-12-26T16:28:24.161Z"
 }
