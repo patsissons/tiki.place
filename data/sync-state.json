@@ -9,8 +9,8 @@
       "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-12-27T16:59:32.957Z",
-      "lastDiscoveryAt": "2026-12-27T16:59:32.957Z",
+      "lastRunAt": "2026-12-28T20:51:38.587Z",
+      "lastDiscoveryAt": "2026-12-28T20:51:38.587Z",
       "lastStatus": "ok",
       "observationCount": 316,
       "requestCount": 2
@@ -23,8 +23,8 @@
       "requestCount": 0
     },
     "user-submission": {
-      "lastRunAt": "2026-12-27T16:59:32.957Z",
-      "lastDiscoveryAt": "2026-12-27T16:59:32.957Z",
+      "lastRunAt": "2026-12-28T20:51:38.587Z",
+      "lastDiscoveryAt": "2026-12-28T20:51:38.587Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -51,7 +51,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-27T16:59:32.957Z",
+      "lastRunAt": "2026-12-28T20:51:38.587Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -59,6 +59,22 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-28T20:51:38.587Z",
+      "durationMs": 36954,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 10,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 10,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
+      ]
+    },
     {
       "at": "2026-12-27T16:59:32.957Z",
       "durationMs": 46670,
@@ -529,25 +545,6 @@
       "placesPublished": 696,
       "needsReview": 138,
       "googleCalls": 10,
-      "warnings": [
-        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
-      ]
-    },
-    {
-      "at": "2026-11-28T18:16:59.390Z",
-      "durationMs": 1127228,
-      "sources": [
-        "allthetikibars",
-        "overture",
-        "tikiatlas",
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 39,
-      "placesPublished": 696,
-      "needsReview": 138,
-      "googleCalls": 39,
       "warnings": [
         "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
       ]
