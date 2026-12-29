@@ -22,9 +22,9 @@
     "tikirat": "trader-nick-s-south-shore-inn"
   },
   "status": {
-    "value": "closed",
-    "sourceId": "google",
-    "at": "2026-10-26T04:35:53.528Z"
+    "value": "temporarily_closed",
+    "sourceId": "tikiwanderlust",
+    "at": "2026-10-30T20:39:09.190Z"
   },
   "contact": {
     "phone": "+1 414-897-7851",
@@ -143,6 +143,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-11-21T22:52:16.549Z",
+  "lastSyncedAt": "2026-12-29T18:07:05.833Z",
   "lastVerifiedAt": "2026-11-14T16:38:04.344Z"
 }
