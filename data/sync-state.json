@@ -9,14 +9,14 @@
       "requestCount": 1
     },
     "tikirat": {
-      "lastRunAt": "2026-12-29T18:07:05.833Z",
-      "lastDiscoveryAt": "2026-12-29T18:07:05.833Z",
+      "lastRunAt": "2026-12-30T17:42:47.185Z",
+      "lastDiscoveryAt": "2026-12-30T17:42:47.185Z",
       "lastStatus": "ok",
       "observationCount": 316,
-      "requestCount": 1
+      "requestCount": 2
     },
     "overture": {
-      "lastRunAt": "2026-12-29T18:07:05.833Z",
+      "lastRunAt": "2026-12-30T17:42:47.185Z",
       "lastDiscoveryAt": "2026-12-02T03:26:44.730Z",
       "lastStatus": "error",
       "observationCount": 2556,
@@ -24,8 +24,8 @@
       "error": "IO Error: No files found that match the pattern \"s3://overturemaps-us-west-2/release/2026-10-21.0/theme=places/type=place/*\"\n\nLINE 6:     FROM read_parquet('s3://overturemaps-us-west-2/release/2026-10...\n                 ^"
     },
     "user-submission": {
-      "lastRunAt": "2026-12-29T18:07:05.833Z",
-      "lastDiscoveryAt": "2026-12-29T18:07:05.833Z",
+      "lastRunAt": "2026-12-30T17:42:47.185Z",
+      "lastDiscoveryAt": "2026-12-30T17:42:47.185Z",
       "lastStatus": "ok",
       "observationCount": 0,
       "requestCount": 1
@@ -52,7 +52,7 @@
       "requestCount": 2
     },
     "mytiki": {
-      "lastRunAt": "2026-12-29T18:07:05.833Z",
+      "lastRunAt": "2026-12-30T17:42:47.185Z",
       "lastStatus": "error",
       "observationCount": 0,
       "requestCount": 0,
@@ -60,6 +60,23 @@
     }
   },
   "runs": [
+    {
+      "at": "2026-12-30T17:42:47.185Z",
+      "durationMs": 35293,
+      "sources": [
+        "tikirat",
+        "user-submission"
+      ],
+      "placesCreated": 0,
+      "placesUpdated": 1,
+      "placesPublished": 696,
+      "needsReview": 138,
+      "googleCalls": 0,
+      "warnings": [
+        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it",
+        "overture: discovery failed: IO Error: No files found that match the pattern \"s3://overturemaps-us-west-2/release/2026-10-21.0/theme=places/type=place/*\"\n\nLINE 6:     FROM read_parquet('s3://overturemaps-us-west-2/release/2026-10...\n                 ^"
+      ]
+    },
     {
       "at": "2026-12-29T18:07:05.833Z",
       "durationMs": 4925,
@@ -534,22 +551,6 @@
       "needsReview": 138,
       "googleCalls": 0,
       "warnings": []
-    },
-    {
-      "at": "2026-11-30T23:27:18.740Z",
-      "durationMs": 35678,
-      "sources": [
-        "tikirat",
-        "user-submission"
-      ],
-      "placesCreated": 0,
-      "placesUpdated": 3,
-      "placesPublished": 696,
-      "needsReview": 138,
-      "googleCalls": 3,
-      "warnings": [
-        "mytiki: discovery failed: mytiki.life served a bot challenge; stopping requests to it"
-      ]
     }
   ]
 }

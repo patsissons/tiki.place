@@ -22,9 +22,9 @@
     "google": "ChIJjXxHANTX54kRBbsxE_cOlFI"
   },
   "status": {
-    "value": "closed",
-    "sourceId": "google",
-    "at": "2026-11-01T16:50:03.603Z"
+    "value": "temporarily_closed",
+    "sourceId": "tikiwanderlust",
+    "at": "2026-10-30T20:39:09.190Z"
   },
   "contact": {
     "phone": "+1 212-582-3200",
@@ -131,6 +131,6 @@
     }
   ],
   "firstSeenAt": "2026-10-26T04:08:35.388Z",
-  "lastSyncedAt": "2026-11-21T22:52:16.549Z",
+  "lastSyncedAt": "2026-12-30T17:42:47.185Z",
   "lastVerifiedAt": "2026-11-15T17:14:47.787Z"
 }
