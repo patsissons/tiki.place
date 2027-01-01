@@ -18,6 +18,12 @@
       "pro": 1366,
       "enterprise": 0,
       "textSearch": 0
+    },
+    "2027-01": {
+      "essentials": 0,
+      "pro": 0,
+      "enterprise": 0,
+      "textSearch": 0
     }
   },
   "days": {
@@ -370,6 +376,12 @@
       "textSearch": 0
     },
     "2026-12-31": {
+      "essentials": 0,
+      "pro": 0,
+      "enterprise": 0,
+      "textSearch": 0
+    },
+    "2027-01-01": {
       "essentials": 0,
       "pro": 0,
       "enterprise": 0,
